@@ -22,12 +22,14 @@ class Solution:
         while left<right:
             if(s[left] in vowels):
                 if(s[right] in vowels):
-                    temp=s[left]
+                    t=s[left]
                     s[left]=s[right]
-                    s[right]=temp
+                    s[right]=t
+                    right-=1
+                    left+=1
                 else:
                     right-=1
             else:
                 left+=1 
-        return s
+        return "".join(s)
     
