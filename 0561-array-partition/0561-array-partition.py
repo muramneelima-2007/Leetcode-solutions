@@ -4,6 +4,5 @@ class Solution:
         total=0
         n=len(nums)
         for i in range(0,n-1,2):
-            a=min(nums[i],nums[i+1])
-            total=total+a 
+            total=total+nums[i]
         return total
