@@ -1,7 +1,9 @@
 class Solution:
     def canConstruct(self, ransomNote: str, magazine: str) -> bool:
-        m=magazine
-        r=ransomNote
+        r=list(ransomNote)
+        m=list(magazine)
+        r.sort()
+        m.sort()
         n=len(m)
         k1=0
         k2=0
