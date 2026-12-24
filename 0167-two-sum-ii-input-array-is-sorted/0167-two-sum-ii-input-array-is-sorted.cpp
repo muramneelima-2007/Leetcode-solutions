@@ -16,6 +16,6 @@ public:
                 right--;
             }
         }
-        return {0};
+        return {};
     }
 };
