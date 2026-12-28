@@ -7,7 +7,7 @@ public:
             if(nums[i]!=0){
                 temp=nums[i];
                 nums[i]=nums[ind];
-                nums[ind]=temp;
+                nums[ind]=temp; 
                 ind++;
             }
         }
